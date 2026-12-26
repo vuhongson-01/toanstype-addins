@@ -1,6 +1,6 @@
 {
-  "webVersion": "0.1.1",
-  "windowsHostVersion": "1.0.2",
+  "webVersion": "0.1.2",
+  "windowsHostVersion": "1.0.3",
   "macManifestVersion": "1.0.0",
   "windowsSetupUrl": "https://github.com/vuhongson-01/toanstype-addins/releases/latest/download/ToansType-Word-Windows-Setup.exe",
   "macZipUrl": "https://github.com/vuhongson-01/toanstype-addins/releases/latest/download/ToansType-Mac.zip"
